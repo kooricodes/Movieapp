@@ -1,0 +1,25 @@
+# Maven
+/target/
+
+# IntelliJ
+/.idea/
+
+# Eclipse
+.project
+.classpath
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database files
+/data/
+
+# Logs
+*.log
+
+# Maven local repository (not usually included)
+/.m2/
